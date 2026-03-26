@@ -13,6 +13,8 @@ git config --global color.ui auto
 git config --global core.editor nano
 ```
 
+<!-- Smoke test branch for gh-address-comments real PR context -->
+
 # Initialization
 
 Creates the .git directory. To undo `rm -r .git`.
